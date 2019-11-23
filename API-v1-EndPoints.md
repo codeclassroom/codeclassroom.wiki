@@ -36,9 +36,63 @@ Data :
 
 ### Logout
 EndPoint : `/logout`
+
 Data : 
 ```json
 
 ```
 
+## Create Classroom
+EndPoint : `/classroom/create`
 
+Data : 
+```json
+"title":"",
+"professor":"",
+"students":""
+```
+
+## View all classrooms
+EndPoint : `/classrooms/`
+
+## View details of a particular classroom
+EndPoint : `/classroom/<int:class_id>/`
+
+## Create Assignment
+EndPoint : `/assignment/create`
+
+Data : 
+```json
+"title":"",
+"deadline":"",
+"language":""
+```
+
+## View Assignments within a class
+EndPoint : `/classroom/<int:class_id>/assignments`
+
+## Create Question
+EndPoint : `/question/create`
+
+Data : 
+```json
+"title":"",
+"description":"",
+"sample_input":"",
+"sample_output":"",
+"marks":"",
+"draft":,
+"assignment":
+```
+
+## View Questions within a Assignment
+EndPoint : `/assignments/<int:assg_id>/questions/`
+
+## Run Code/Programs
+EndPoint : `/coderunner`
+
+Data : 
+```json
+"code":"",
+"description":"",
+```
